@@ -7,7 +7,7 @@ import (
 	"github.com/rancher/wrangler/v3/pkg/schemas/openapi"
 
 	"github.com/rancher/wrangler/v3/pkg/crd"
-	v1 "k8s.io/apiextensions-apiserver/pkg/apis/apiextensions/v1"
+	v1 "k8s.io/apiextensions-api/pkg/apis/apiextensions/v1"
 	"k8s.io/client-go/rest"
 )
 
