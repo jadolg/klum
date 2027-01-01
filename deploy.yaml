@@ -24,7 +24,7 @@ spec:
     spec:
       serviceAccountName: klum
       containers:
-        - image: ghcr.io/jadolg/klum:v0.8.19
+        - image: ghcr.io/jadolg/klum:v0.8.20
           imagePullPolicy: IfNotPresent
           name: klum
           securityContext:
